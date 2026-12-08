@@ -1,0 +1,12 @@
+{
+  "file": "swordfish.jpg",
+  "size": 51693,
+  "sha256": "e5de7e9d973727c6f29eb9d6f7c957fe019249b1968858001642b26bd9d53d62",
+  "chunkSize": 21000,
+  "encoding": "base64",
+  "parts": [
+    "swordfish.jpg.part01.b64",
+    "swordfish.jpg.part02.b64",
+    "swordfish.jpg.part03.b64"
+  ]
+}

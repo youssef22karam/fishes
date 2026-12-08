@@ -1,0 +1,19 @@
+{
+  "file": "ocean-sunfish.jpg",
+  "size": 203649,
+  "sha256": "3d5203761231b35ebc9ac0062bc3251d7bd98162ef46ce2247abf96593a1c152",
+  "chunkSize": 21000,
+  "encoding": "base64",
+  "parts": [
+    "ocean-sunfish.jpg.part01.b64",
+    "ocean-sunfish.jpg.part02.b64",
+    "ocean-sunfish.jpg.part03.b64",
+    "ocean-sunfish.jpg.part04.b64",
+    "ocean-sunfish.jpg.part05.b64",
+    "ocean-sunfish.jpg.part06.b64",
+    "ocean-sunfish.jpg.part07.b64",
+    "ocean-sunfish.jpg.part08.b64",
+    "ocean-sunfish.jpg.part09.b64",
+    "ocean-sunfish.jpg.part10.b64"
+  ]
+}

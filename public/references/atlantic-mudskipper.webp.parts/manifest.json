@@ -1,0 +1,13 @@
+{
+  "file": "atlantic-mudskipper.webp",
+  "size": 66866,
+  "sha256": "1fbbc73f83d1614b254fe5f5fbdebdf841912fcdbec4763c23ba42da626f860a",
+  "chunkSize": 21000,
+  "encoding": "base64",
+  "parts": [
+    "atlantic-mudskipper.webp.part01.b64",
+    "atlantic-mudskipper.webp.part02.b64",
+    "atlantic-mudskipper.webp.part03.b64",
+    "atlantic-mudskipper.webp.part04.b64"
+  ]
+}

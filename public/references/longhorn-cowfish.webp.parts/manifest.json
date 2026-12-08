@@ -1,0 +1,13 @@
+{
+  "file": "longhorn-cowfish.webp",
+  "size": 70282,
+  "sha256": "46bcfdd21a6fc7b84882fc14b210eea6750377f972985f98a49c25b9852f2de4",
+  "chunkSize": 21000,
+  "encoding": "base64",
+  "parts": [
+    "longhorn-cowfish.webp.part01.b64",
+    "longhorn-cowfish.webp.part02.b64",
+    "longhorn-cowfish.webp.part03.b64",
+    "longhorn-cowfish.webp.part04.b64"
+  ]
+}

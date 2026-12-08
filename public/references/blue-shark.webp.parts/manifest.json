@@ -1,0 +1,11 @@
+{
+  "file": "blue-shark.webp",
+  "size": 26998,
+  "sha256": "d5be1f65c6f9dab962001a7cee9a4aafc7837cfd6f295bfe37a827e0202145c4",
+  "chunkSize": 21000,
+  "encoding": "base64",
+  "parts": [
+    "blue-shark.webp.part01.b64",
+    "blue-shark.webp.part02.b64"
+  ]
+}

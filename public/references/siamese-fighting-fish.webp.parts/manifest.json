@@ -1,0 +1,11 @@
+{
+  "file": "siamese-fighting-fish.webp",
+  "size": 21604,
+  "sha256": "2d6cef3fa6185ddd6128339cf02a2675c3ea7f3a80987ce6570c73af0df0c327",
+  "chunkSize": 21000,
+  "encoding": "base64",
+  "parts": [
+    "siamese-fighting-fish.webp.part01.b64",
+    "siamese-fighting-fish.webp.part02.b64"
+  ]
+}

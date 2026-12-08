@@ -1,0 +1,11 @@
+{
+  "file": "warty-frogfish.webp",
+  "size": 28262,
+  "sha256": "93962689219454f42787f5686e3b335db2dbb9b5dc671689997ed8121a3765d2",
+  "chunkSize": 21000,
+  "encoding": "base64",
+  "parts": [
+    "warty-frogfish.webp.part01.b64",
+    "warty-frogfish.webp.part02.b64"
+  ]
+}

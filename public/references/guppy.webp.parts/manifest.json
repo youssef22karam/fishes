@@ -1,0 +1,15 @@
+{
+  "file": "guppy.webp",
+  "size": 106344,
+  "sha256": "fe6463ec4d570447326011e1d4b8a6f73e9716ebb064879cd3c644fc5029a1c5",
+  "chunkSize": 21000,
+  "encoding": "base64",
+  "parts": [
+    "guppy.webp.part01.b64",
+    "guppy.webp.part02.b64",
+    "guppy.webp.part03.b64",
+    "guppy.webp.part04.b64",
+    "guppy.webp.part05.b64",
+    "guppy.webp.part06.b64"
+  ]
+}

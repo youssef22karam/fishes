@@ -1,0 +1,13 @@
+{
+  "file": "southern-stingray.webp",
+  "size": 63496,
+  "sha256": "e26b8ea2e423aabd72fe520f384587c4b3abaeed3e08d1c48e24b4ab90a588ec",
+  "chunkSize": 21000,
+  "encoding": "base64",
+  "parts": [
+    "southern-stingray.webp.part01.b64",
+    "southern-stingray.webp.part02.b64",
+    "southern-stingray.webp.part03.b64",
+    "southern-stingray.webp.part04.b64"
+  ]
+}

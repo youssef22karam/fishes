@@ -1,0 +1,17 @@
+{
+  "file": "scalloped-hammerhead.jpg",
+  "size": 165641,
+  "sha256": "221ce227505e4f0ed63cae7ae46e2d2c75f8a262e5c1b4d03f18a0c1fa9c56d3",
+  "chunkSize": 21000,
+  "encoding": "base64",
+  "parts": [
+    "scalloped-hammerhead.jpg.part01.b64",
+    "scalloped-hammerhead.jpg.part02.b64",
+    "scalloped-hammerhead.jpg.part03.b64",
+    "scalloped-hammerhead.jpg.part04.b64",
+    "scalloped-hammerhead.jpg.part05.b64",
+    "scalloped-hammerhead.jpg.part06.b64",
+    "scalloped-hammerhead.jpg.part07.b64",
+    "scalloped-hammerhead.jpg.part08.b64"
+  ]
+}

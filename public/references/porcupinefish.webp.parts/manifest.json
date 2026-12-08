@@ -1,0 +1,10 @@
+{
+  "file": "porcupinefish.webp",
+  "size": 19308,
+  "sha256": "2d848f3cfe894593ec876b3475b19001d785a3ba1c84128f304384f439a4e4d0",
+  "chunkSize": 21000,
+  "encoding": "base64",
+  "parts": [
+    "porcupinefish.webp.part01.b64"
+  ]
+}

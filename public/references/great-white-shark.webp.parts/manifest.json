@@ -1,0 +1,12 @@
+{
+  "file": "great-white-shark.webp",
+  "size": 42542,
+  "sha256": "76a825140ea0c6182c02b4747f6ea4edf7f0f59efd663dc658ed1b1877e96e50",
+  "chunkSize": 21000,
+  "encoding": "base64",
+  "parts": [
+    "great-white-shark.webp.part01.b64",
+    "great-white-shark.webp.part02.b64",
+    "great-white-shark.webp.part03.b64"
+  ]
+}
